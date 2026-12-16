@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/.env", "destination": "/api/fixture?f=/.env" },
+    { "source": "/backup.sql", "destination": "/api/fixture?f=/backup.sql" },
+    { "source": "/app.js.map", "destination": "/api/fixture?f=/app.js.map" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ]
+}
