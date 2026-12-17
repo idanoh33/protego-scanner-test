@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<!-- Fake version markers so the scanner's known-exploited-software check has something to match. -->
+<meta name="generator" content="WordPress 6.8.5">
 <title>Protego scanner test target</title>
 </head>
 <body>
 <h1>Protego scanner test target</h1>
-<p>This site is a deliberate test target for the <a href="https://protego.me/tools/vulnerability-scanner">Protego website scanner</a>. It exposes fake files on purpose (a <code>.env</code> file and <code>backup.sql</code>) so the scanner's deep checks have something to find.</p>
+<p>This site is a deliberate test target for the <a href="https://protego.me/tools/vulnerability-scanner">Protego website scanner</a>. It exposes fake files on purpose (a <code>.env</code> file and <code>backup.sql</code>) so the scanner's deep checks have something to find. It also claims to run WordPress 6.8.5 and Next.js 15.5.6, old versions with exploited vulnerabilities, so the known-exploited-software check has something to match.</p>
 <p>Nothing here is real: every value is a placeholder and there is no backend.</p>
 <script src="/app.js"></script>
 </body>
